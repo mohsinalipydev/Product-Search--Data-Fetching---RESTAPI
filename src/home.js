@@ -1,9 +1,9 @@
 import { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { useCartContext } from './CartContext';
+import { useContextValue } from './Context';
 
  function Home() {
-  const { addToCart, cartCount } = useCartContext();
+  const { addToCart, cartCount } = useContextValue();
   const [search, setSearch] = useState('');
   const [category, setCategory] = useState('');
   const [products, setProducts] = useState([]);

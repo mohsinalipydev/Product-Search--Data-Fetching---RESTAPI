@@ -35,8 +35,9 @@
   margin-top: 15px;
   padding: 12px;
   background: #fff;
-  color: #cd3636;
-  
-  
+  border: 1px solid #ccc;
+  border-radius: 6px;
   text-align: right;
+  background-color:#02755e;
+  color: #fff;
 }

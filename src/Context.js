@@ -1,8 +1,8 @@
 import { createContext, useContext, useState } from 'react';
 
-const CartContext = createContext(null);
+const Context = createContext(null);
 
-export function CartProvider({ children }) {
+export function ContextProvider({ children }) {
   const [cart, setCart] = useState([]);
 
   const addToCart = (product) => {
@@ -39,14 +39,14 @@ export function CartProvider({ children }) {
   const cartTotal = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
 
   return (
-    <CartContext.Provider
-      value={{cart,cartCount,cartTotal,addToCart,increaseQuantity,decreaseQuantity,}}
+    <Context.Provider
+      value={{ cart, cartCount, cartTotal,addToCart,increaseQuantity,decreaseQuantity,}}
     >
       {children}
-    </CartContext.Provider>
+    </Context.Provider>
   );
 }
 
-export function useCartContext() {
-  return useContext(CartContext);
+export function useContextValue() {
+  return useContext(Context);
 }

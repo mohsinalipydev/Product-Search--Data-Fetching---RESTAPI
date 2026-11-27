@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom';
-import { useCartContext } from './CartContext';
+import { useContextValue } from './Context';
 import './cart.css';
 
 export default function CartPage() {
-  const { cart, cartTotal, increaseQuantity, decreaseQuantity } = useCartContext();
+  const { cart, cartTotal, increaseQuantity, decreaseQuantity } = useContextValue();
 
   return (
     <div className="cart-page">

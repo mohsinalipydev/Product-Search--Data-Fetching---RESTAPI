@@ -2,17 +2,17 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import './App.css';
 import Home from './home';
 import CartPage from './cart';
-import { CartProvider } from './CartContext';
+import { ContextProvider } from './Context';
 
 function App() {
   return (
     <BrowserRouter>
-      <CartProvider>
+      <ContextProvider>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/cart" element={<CartPage />} />
         </Routes>
-      </CartProvider>
+      </ContextProvider>
     </BrowserRouter>
   );
 }
